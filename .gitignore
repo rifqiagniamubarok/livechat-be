@@ -1,0 +1,46 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.cov
+
+# Dependency directories (remove the comment below if you use Go modules)
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE/editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+*.log
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Trash-*
+.Spotlight-V100
+.fseventsd
+
+# Test binary, coverage, and profiling files
+*.prof
+*.pb.go
+
+# Go build cache
+bin/
+pkg/
+
+# Local env files
+.env
+.env.*
